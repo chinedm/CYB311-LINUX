@@ -26,9 +26,7 @@ in demonstrations and practical exercises.
 
 ## Interactive Laboratory Sessions
 
-### Lab 5A — Linux Users, Groups and Permissions
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chinedm/CYB311-LINUX/blob/main/Week-05/Lab_5A.ipynb)
+### Lab 5A — Linux Users, Groups and Permissions  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chinedm/CYB311-LINUX/blob/main/Week-05/Lab_5A.ipynb)
 
 Topics covered:
 
@@ -40,9 +38,7 @@ Topics covered:
 - Special permissions
 - Access Control Lists
 
-### Lab 5B — Secure Linux Administration
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chinedm/CYB311-LINUX/blob/main/Week-05/Lab_5B.ipynb)
+### Lab 5B — Secure Linux Administration [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chinedm/CYB311-LINUX/blob/main/Week-05/Lab_5B.ipynb)
 
 Topics covered:
 
